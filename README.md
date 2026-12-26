@@ -24,6 +24,27 @@ Real-model quality, load testing, and public deployment still need validation.
 · [Hybrid retrieval](#enable-hybrid-retrieval) · [Testing](#testing-and-evaluation)
 · [GitHub](#publish-on-github) · [References](#course-reference-and-attribution)
 
+## Demo
+
+![Production RAG demo](assets/demo/demo.gif)
+
+It loads documents, answers with a citation, and declines a question the documents cannot answer. This is offline mode, without an LLM.
+
+[Watch the full-quality video](assets/demo/demo.mp4)
+
+<details>
+<summary>Output screenshots</summary>
+
+![An answer with its source document and page.](assets/demo/output-1.png)
+
+*An answer with its source document and page.*
+
+![No evidence, so no answer. Below it, 8 of 8 evaluation cases pass.](assets/demo/output-2.png)
+
+*No evidence, so no answer. Below it, 8 of 8 evaluation cases pass.*
+
+</details>
+
 ## What you will build
 
 | Capability | Included behavior |
